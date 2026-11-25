@@ -1,7 +1,7 @@
 """Generate the figures of the hierarchical clustering research page.
 
 Usage (from the repository root):  python3 _scripts/research_figures.py assets/img/research
-Writes clustering-at-work.svg (the opening figure), flat-clusterings.svg (Figure 1),
+Writes clustering-at-work.svg (the opening figure of the overview page, /research/), flat-clusterings.svg (Figure 1),
 backbone.svg (Figure 3), kleinberg-axioms.svg (Figure 4), flat-consistency.svg (Figure 5),
 hierarchy.svg (Figure 6), axioms.svg (Figure 7), ultrametric.svg (Figure 8), refinement-order.svg (Figure 9)
 and well-separated.svg (Figure 10). Figure 1 uses the same

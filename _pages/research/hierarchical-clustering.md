@@ -32,15 +32,9 @@ HOW TO EDIT THIS PAGE (this comment is not shown on the site)
 • Link to a paper in the list at the bottom with its key, e.g. [our paper](#kuroda2026hierarchical).
 {% endcomment %}
 
-## Clustering is everywhere
+## Clustering is ill-posed
 
-{% include research-figure.liquid src="/assets/img/research/clustering-at-work.svg" alt="Six small illustrations: a phylogenetic tree with colored clades, cells grouped into cell types, a network split into communities, a nearest-neighbor search that visits only the clusters closest to a query, images labelled by their cluster for self-supervised learning, and documents organized into a tree of clusters and summaries." caption="Clustering at work: on its own (top) and inside machine learning systems (bottom)." %}
-
-Clustering is one of the most widely used tasks in machine learning and data analysis. On its own, it helps make sense of data, from grouping species into clades and cells into cell types to finding communities in networks. It is also a building block of larger machine learning systems: it speeds up nearest-neighbor search (Jégou et al., 2011; Johnson et al., 2019), provides pseudo-labels for self-supervised learning (Caron et al., 2018, 2020), and organizes documents for retrieval by language models (Sarthi et al., 2024).
-
-## …but ill-posed
-
-The task is to group similar points into the same group, a *cluster*, while putting dissimilar points into different clusters. However, clustering is an ill-posed problem. There is no consensus on what a cluster is, and the same data often admit several equally sensible clusterings (Figure 1). This is more than a practical nuisance: Kleinberg (2002) proved that no clustering method can satisfy three natural requirements at the same time ([details below](#kleinbergs-impossibility-theorem)).
+Clustering is one of the most widely used tasks in machine learning and data analysis. The task is to group similar points into the same group, a *cluster*, while putting dissimilar points into different clusters. However, clustering is an ill-posed problem. There is no consensus on what a cluster is, and the same data often admit several equally sensible clusterings (Figure 1). This is more than a practical nuisance: Kleinberg (2002) proved that no clustering method can satisfy three natural requirements at the same time ([details below](#kleinbergs-impossibility-theorem)).
 
 {% include research-figure.liquid src="/assets/img/research/flat-clusterings.svg" alt="The same 25 points shown three times: unlabeled, split into two clusters, and split into five clusters." caption="**Figure 1.** Which clustering is correct? The data in (a) can be split into two clusters (b) or into five (c). Both answers are sensible: they describe the data at different resolutions." %}
 
@@ -170,8 +164,3 @@ Any finite collection of admissible methods therefore shares a common backbone, 
 - D. Bryant and V. Berry. A structured family of clustering and tree construction methods. _Advances in Applied Mathematics_, 27(4):705–732, 2001.
 - J. Kleinberg. An impossibility theorem for clustering. _Advances in Neural Information Processing Systems 15_ (NIPS), 2002.
 - D. Kuroda, M. Dreveton, M. Grossglauser, and P. Thiran. [Hierarchical clustering can jointly satisfy richness, consistency, and scale invariance](https://arxiv.org/abs/2609.11173). arXiv:2609.11173, 2026.
-- M. Caron, P. Bojanowski, A. Joulin, and M. Douze. Deep clustering for unsupervised learning of visual features. _ECCV_, 2018.
-- M. Caron, I. Misra, J. Mairal, P. Goyal, P. Bojanowski, and A. Joulin. Unsupervised learning of visual features by contrasting cluster assignments. _NeurIPS_, 2020.
-- H. Jégou, M. Douze, and C. Schmid. Product quantization for nearest neighbor search. _IEEE Transactions on Pattern Analysis and Machine Intelligence_, 2011.
-- J. Johnson, M. Douze, and H. Jégou. Billion-scale similarity search with GPUs. _IEEE Transactions on Big Data_, 2019.
-- P. Sarthi, S. Abdullah, A. Tuli, S. Khanna, A. Goldie, and C. D. Manning. RAPTOR: Recursive abstractive processing for tree-organized retrieval. _ICLR_, 2024.

@@ -21,9 +21,15 @@ Same conventions as _pages/research/hierarchical-clustering.md. Each project has
 this page only gives a short summary of each and links to it.
 {% endcomment %}
 
+## Clustering is everywhere
+
+{% include research-figure.liquid src="/assets/img/research/clustering-at-work.svg" alt="Six small illustrations: a phylogenetic tree with colored clades, cells grouped into cell types, a network split into communities, a nearest-neighbor search that visits only the clusters closest to a query, images labelled by their cluster for self-supervised learning, and documents organized into a tree of clusters and summaries." caption="Clustering at work: on its own (top) and inside machine learning systems (bottom)." %}
+
+Clustering is one of the most widely used tasks in machine learning and data analysis. On its own, it helps make sense of data, from grouping species into clades and cells into cell types to finding communities in networks. It is also a building block of larger machine learning systems: it speeds up nearest-neighbor search (Jégou et al., 2011; Johnson et al., 2019), provides pseudo-labels for self-supervised learning (Caron et al., 2018, 2020), and organizes documents for retrieval by language models (Sarthi et al., 2024).
+
 ## Why hierarchies
 
-Clustering groups similar items together. Hierarchical clustering goes further: it organizes the data into a tree of nested clusters, with broad groups at the top and finer subgroups below (Figure 1). It does not require choosing the number of clusters in advance, and it shows the data at every resolution at once. This makes it a standard tool for exploring data, from evolutionary trees in biology to the organization of documents and images.
+Most clustering methods return a single grouping of the data. Hierarchical clustering goes further: it organizes the data into a tree of nested clusters, with broad groups at the top and finer subgroups below (Figure 1). It does not require choosing the number of clusters in advance, and it shows the data at every resolution at once. Several of the examples above are hierarchical by nature: species form a tree of clades, and retrieval systems for language models organize documents into a tree of clusters.
 
 {% include research-figure.liquid src="/assets/img/research/hierarchy-example.svg" alt="Points grouped into nested clusters A and B, and the corresponding tree in which A splits into two sub-clusters and B into three." caption="**Figure 1.** A hierarchical clustering. (a) Nested clusters: A and B, each made of smaller clusters. (b) The corresponding tree. The three sub-clusters of B merge at the same level, so the tree need not be binary." %}
 
@@ -52,3 +58,11 @@ Linkage, the most popular hierarchical clustering method, comes in many variants
 The two projects start from different questions, but they arrive at the same answer. The axiomatic study finds that admissible methods can disagree, yet they all keep a common backbone of well-separated clusters. The linkage study finds that linkage rules can build very different trees, yet many of them, including single, complete and average linkage, find every locally well-separated cluster. So, in both cases, there is no single right tree, but there is a part of the tree that every good method gets right: the clusters that stand clearly apart from the rest of the data. Methods differ only in how much structure they add beyond these clusters, and this choice can be left to the task at hand.
 
 The same questions arise when the data form a network rather than a set of points. In hierarchical community detection, groups of nodes nest inside larger groups, and we ask when bottom-up algorithms, which build the hierarchy by merging small communities, recover it correctly, and when they do better than top-down algorithms, which split the network recursively ([Dreveton, Kuroda, Grossglauser & Thiran, 2026](#dreveton2026bottomup)).
+
+## References
+
+- M. Caron, P. Bojanowski, A. Joulin, and M. Douze. Deep clustering for unsupervised learning of visual features. _ECCV_, 2018.
+- M. Caron, I. Misra, J. Mairal, P. Goyal, P. Bojanowski, and A. Joulin. Unsupervised learning of visual features by contrasting cluster assignments. _NeurIPS_, 2020.
+- H. Jégou, M. Douze, and C. Schmid. Product quantization for nearest neighbor search. _IEEE Transactions on Pattern Analysis and Machine Intelligence_, 2011.
+- J. Johnson, M. Douze, and H. Jégou. Billion-scale similarity search with GPUs. _IEEE Transactions on Big Data_, 2019.
+- P. Sarthi, S. Abdullah, A. Tuli, S. Khanna, A. Goldie, and C. D. Manning. RAPTOR: Recursive abstractive processing for tree-organized retrieval. _ICLR_, 2024.
