@@ -46,7 +46,9 @@ Flat clustering is not: Kleinberg proved that no clustering method can satisfy t
 
 ## Which linkage rule should we use?
 
-Linkage, the most popular hierarchical clustering method, comes in many variants that build different trees from the same data. We characterize exactly which variants are guaranteed to find every locally well-separated cluster, a strict but intuitive notion of cluster. Single, complete and average linkage are; Ward's, centroid and median linkage are not. And once the clusters that are not locally well separated are pruned, all the guaranteed variants return the same tree (Figure 3).
+The axiomatic study starts from requirements on clustering methods. This project starts instead from the clusters themselves. A cluster is *locally well separated* if each of its points is closer to every other point of the cluster than to any point outside it. This starting point is more constrained, since not every meaningful cluster passes the test. But a cluster that does pass is clearly supported by the data, so a good method should find it.
+
+We use this test to compare the variants of linkage, the most popular hierarchical clustering method, which build different trees from the same data. We characterize exactly which variants are guaranteed to find every locally well-separated cluster: single, complete and average linkage are; Ward's, centroid and median linkage are not. And once the clusters that are not locally well separated are pruned, all the guaranteed variants return the same tree (Figure 3).
 
 {% include research-figure.liquid src="/assets/img/research/pruning.svg" alt="Three panels: the single linkage tree and the average and complete linkage tree of four points, each with a crossed-out cluster, and the common tree obtained after pruning." caption="**Figure 3.** Two linkage rules build different trees from the same four points (a, b). After the clusters that are not locally well separated are pruned, both give the same tree (c)." %}
 
@@ -56,8 +58,6 @@ Linkage, the most popular hierarchical clustering method, comes in many variants
 ## A common picture
 
 The two projects start from different questions, but they arrive at the same answer. The axiomatic study finds that admissible methods can disagree, yet they all keep a common backbone of well-separated clusters. The linkage study finds that linkage rules can build very different trees, yet many of them, including single, complete and average linkage, find every locally well-separated cluster. So, in both cases, there is no single right tree, but there is a part of the tree that every good method gets right: the clusters that stand clearly apart from the rest of the data. Methods differ only in how much structure they add beyond these clusters, and this choice can be left to the task at hand.
-
-The same questions arise when the data form a network rather than a set of points. In hierarchical community detection, groups of nodes nest inside larger groups, and we ask when bottom-up algorithms, which build the hierarchy by merging small communities, recover it correctly, and when they do better than top-down algorithms, which split the network recursively ([Dreveton, Kuroda, Grossglauser & Thiran, 2026](#dreveton2026bottomup)).
 
 ## References
 
