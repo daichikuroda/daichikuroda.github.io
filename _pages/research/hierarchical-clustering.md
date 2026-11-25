@@ -1,14 +1,15 @@
 ---
 layout: topic
-title: Hierarchical clustering
+title: Axioms for hierarchical clustering
 permalink: /research/hierarchical-clustering/
+parent: /research/
 lede: >-
   Clustering has no agreed-upon definition, and no clustering method can satisfy three natural requirements at once.
   Hierarchical clustering escapes this impossibility.
 description: >-
   Daichi Kuroda's research on the foundations of hierarchical clustering: why clustering is ill-posed,
   Kleinberg's impossibility theorem, and how hierarchical clustering escapes it.
-topic: hierarchical-clustering # papers in _data/research.json with this topic are listed at the bottom
+topic: axioms # papers in _data/research.json with this topic are listed at the bottom
 math: true
 
 # Set to `false` to hide this page (and the "Research" menu link) from the live site.

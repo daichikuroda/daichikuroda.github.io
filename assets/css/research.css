@@ -1011,6 +1011,11 @@ mjx-container[display="true"] {
   margin-top: 28px;
   font-size: 0.9rem;
 }
+.read-more {
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
 
 /* 10. Draft & preview aids (development builds only) --------------------- */
 .preview-banner {

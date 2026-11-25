@@ -1,0 +1,52 @@
+---
+layout: topic
+title: Hierarchical clustering
+permalink: /research/
+research_index: true # the "Research" menu link opens this page
+lede: >-
+  Hierarchical clustering organizes data into a tree of nested clusters, from broad groups down to fine subgroups.
+  My research asks what a good hierarchical clustering method should do, and which methods do it.
+description: >-
+  An overview of Daichi Kuroda's research on hierarchical clustering: an axiomatic view of the problem,
+  and which linkage rules find every locally well-separated cluster.
+topic: hierarchical-clustering # papers in _data/research.json with this topic are listed at the bottom
+
+# Set to `true` to show this page on the live site (the "Research" menu link then opens it).
+published: false
+---
+
+{% comment %}
+HOW TO EDIT THIS PAGE (this comment is not shown on the site)
+Same conventions as _pages/research/hierarchical-clustering.md. Each project has its own page;
+this page only gives a short summary of each and links to it.
+{% endcomment %}
+
+## Why hierarchies
+
+Clustering groups similar items together. Hierarchical clustering goes further: it organizes the data into a tree of nested clusters, with broad groups at the top and finer subgroups below (Figure 1). It does not require choosing the number of clusters in advance, and it shows the data at every resolution at once. This makes it a standard tool for exploring data, from evolutionary trees in biology to the organization of documents and images.
+
+{% include research-figure.liquid src="/assets/img/research/hierarchy-example.svg" alt="Points grouped into nested clusters A and B, and the corresponding tree in which A splits into two sub-clusters and B into three." caption="**Figure 1.** A hierarchical clustering. (a) Nested clusters: A and B, each made of smaller clusters. (b) The corresponding tree. The three sub-clusters of B merge at the same level, so the tree need not be binary." %}
+
+There are many hierarchical clustering methods, however, and they build different trees from the same data. Which one should we use, and what would it even mean for a tree to be right? My collaborators and I approach these questions from two directions.
+
+## Is hierarchical clustering well-posed?
+
+Flat clustering is not: Kleinberg proved that no clustering method can satisfy three natural requirements at once. We show that hierarchical versions of these requirements can all be satisfied, by infinitely many methods. None of these methods is the best one, and on some data they find clusters that cannot belong to the same tree. Yet they all contain a common backbone of well-separated clusters, and they differ only in how much structure they reveal beyond it (Figure 2).
+
+{% include research-figure.liquid src="/assets/img/research/backbone.svg" alt="Four panels: data with two well-separated groups A and B, the backbone tree, and two admissible trees that group the middle sub-group of B differently." caption="**Figure 2.** Schematic illustration. (a) Data with two well-separated groups, A and B. (b) The backbone: the clusters that are well separated from the rest of the data. Admissible methods contain them once the separation is large enough. (c, d) Beyond the backbone, admissible methods may disagree: here one groups B2 with B1, the other B2 with B3." %}
+
+[Read more: Axioms for hierarchical clustering →](/research/hierarchical-clustering/)
+{: .read-more}
+
+## Which linkage rule should we use?
+
+Linkage, the most popular hierarchical clustering method, comes in many variants that build different trees from the same data. We characterize exactly which variants are guaranteed to find every locally well-separated cluster, a strict but intuitive notion of cluster. Single, complete and average linkage are; Ward's, centroid and median linkage are not. And once the clusters that are not locally well separated are pruned, all the guaranteed variants return the same tree (Figure 3).
+
+{% include research-figure.liquid src="/assets/img/research/pruning.svg" alt="Three panels: the single linkage tree and the average and complete linkage tree of four points, each with a crossed-out cluster, and the common tree obtained after pruning." caption="**Figure 3.** Two linkage rules build different trees from the same four points (a, b). After the clusters that are not locally well separated are pruned, both give the same tree (c)." %}
+
+[Read more: Linkage rules and well-separated clusters →](/research/linkage/)
+{: .read-more}
+
+## A common picture
+
+The two projects point to the same picture. Well-separated clusters are the part of a hierarchy on which good methods agree, and methods differ in how much structure they add beyond them. Beyond these two projects, we also study hierarchical community detection in networks, and when bottom-up algorithms recover the hierarchy of communities ([Dreveton, Kuroda, Grossglauser & Thiran, 2026](#dreveton2026bottomup)).

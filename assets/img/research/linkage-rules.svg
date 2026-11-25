@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 272" font-family="Inter, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Different linkage rules build different trees from the same data</title>
+<desc id="d">Three panels. (a) A 4 by 4 dissimilarity matrix on points x1 to x4. (b) After x1 and x2 merge, the new cluster is 2.2 from x4 under every rule, but 2, 2.5 or 3 from x3 under single, average or complete linkage. (c) Single linkage then merges x3, while average and complete linkage merge x4, giving two different trees.</desc>
+<rect width="720" height="272" rx="12" fill="#ffffff"/>
+<defs><marker id="arrL" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b757d"/></marker></defs>
+<rect x="12" y="12" width="226" height="222" rx="12" fill="#f5f8f8"/>
+<text x="125.0" y="258.0" font-size="13" font-weight="600" fill="#1b2329" text-anchor="middle" >(a) Dissimilarities</text>
+<text x="42.0" y="79.0" font-size="12" font-weight="600" fill="#6b757d" text-anchor="middle" ><tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">1</tspan><tspan dy="-0.28em">​</tspan></text>
+<text x="75.0" y="46.0" font-size="12" font-weight="600" fill="#6b757d" text-anchor="middle" ><tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">1</tspan><tspan dy="-0.28em">​</tspan></text>
+<rect x="56" y="56" width="38" height="38" fill="#0d6470" fill-opacity="0.00" stroke="#f5f8f8" stroke-width="2"/>
+<text x="75.0" y="79.0" font-size="12" font-weight="400" fill="#6b757d" text-anchor="middle" >0</text>
+<rect x="94" y="56" width="38" height="38" fill="#0d6470" fill-opacity="0.58" stroke="#f5f8f8" stroke-width="2"/>
+<text x="113.0" y="79.0" font-size="12" font-weight="400" fill="#1b2329" text-anchor="middle" >1.1</text>
+<rect x="132" y="56" width="38" height="38" fill="#0d6470" fill-opacity="0.36" stroke="#f5f8f8" stroke-width="2"/>
+<text x="151.0" y="79.0" font-size="12" font-weight="400" fill="#1b2329" text-anchor="middle" >2</text>
+<rect x="170" y="56" width="38" height="38" fill="#0d6470" fill-opacity="0.31" stroke="#f5f8f8" stroke-width="2"/>
+<text x="189.0" y="79.0" font-size="12" font-weight="400" fill="#1b2329" text-anchor="middle" >2.2</text>
+<text x="42.0" y="117.0" font-size="12" font-weight="600" fill="#6b757d" text-anchor="middle" ><tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">2</tspan><tspan dy="-0.28em">​</tspan></text>
+<text x="113.0" y="46.0" font-size="12" font-weight="600" fill="#6b757d" text-anchor="middle" ><tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">2</tspan><tspan dy="-0.28em">​</tspan></text>
+<rect x="56" y="94" width="38" height="38" fill="#0d6470" fill-opacity="0.58" stroke="#f5f8f8" stroke-width="2"/>
+<text x="75.0" y="117.0" font-size="12" font-weight="400" fill="#1b2329" text-anchor="middle" >1.1</text>
+<rect x="94" y="94" width="38" height="38" fill="#0d6470" fill-opacity="0.00" stroke="#f5f8f8" stroke-width="2"/>
+<text x="113.0" y="117.0" font-size="12" font-weight="400" fill="#6b757d" text-anchor="middle" >0</text>
+<rect x="132" y="94" width="38" height="38" fill="#0d6470" fill-opacity="0.11" stroke="#f5f8f8" stroke-width="2"/>
+<text x="151.0" y="117.0" font-size="12" font-weight="400" fill="#1b2329" text-anchor="middle" >3</text>
+<rect x="170" y="94" width="38" height="38" fill="#0d6470" fill-opacity="0.31" stroke="#f5f8f8" stroke-width="2"/>
+<text x="189.0" y="117.0" font-size="12" font-weight="400" fill="#1b2329" text-anchor="middle" >2.2</text>
+<text x="42.0" y="155.0" font-size="12" font-weight="600" fill="#6b757d" text-anchor="middle" ><tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">3</tspan><tspan dy="-0.28em">​</tspan></text>
+<text x="151.0" y="46.0" font-size="12" font-weight="600" fill="#6b757d" text-anchor="middle" ><tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">3</tspan><tspan dy="-0.28em">​</tspan></text>
+<rect x="56" y="132" width="38" height="38" fill="#0d6470" fill-opacity="0.36" stroke="#f5f8f8" stroke-width="2"/>
+<text x="75.0" y="155.0" font-size="12" font-weight="400" fill="#1b2329" text-anchor="middle" >2</text>
+<rect x="94" y="132" width="38" height="38" fill="#0d6470" fill-opacity="0.11" stroke="#f5f8f8" stroke-width="2"/>
+<text x="113.0" y="155.0" font-size="12" font-weight="400" fill="#1b2329" text-anchor="middle" >3</text>
+<rect x="132" y="132" width="38" height="38" fill="#0d6470" fill-opacity="0.00" stroke="#f5f8f8" stroke-width="2"/>
+<text x="151.0" y="155.0" font-size="12" font-weight="400" fill="#6b757d" text-anchor="middle" >0</text>
+<rect x="170" y="132" width="38" height="38" fill="#0d6470" fill-opacity="0.24" stroke="#f5f8f8" stroke-width="2"/>
+<text x="189.0" y="155.0" font-size="12" font-weight="400" fill="#1b2329" text-anchor="middle" >2.5</text>
+<text x="42.0" y="193.0" font-size="12" font-weight="600" fill="#6b757d" text-anchor="middle" ><tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">4</tspan><tspan dy="-0.28em">​</tspan></text>
+<text x="189.0" y="46.0" font-size="12" font-weight="600" fill="#6b757d" text-anchor="middle" ><tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">4</tspan><tspan dy="-0.28em">​</tspan></text>
+<rect x="56" y="170" width="38" height="38" fill="#0d6470" fill-opacity="0.31" stroke="#f5f8f8" stroke-width="2"/>
+<text x="75.0" y="193.0" font-size="12" font-weight="400" fill="#1b2329" text-anchor="middle" >2.2</text>
+<rect x="94" y="170" width="38" height="38" fill="#0d6470" fill-opacity="0.31" stroke="#f5f8f8" stroke-width="2"/>
+<text x="113.0" y="193.0" font-size="12" font-weight="400" fill="#1b2329" text-anchor="middle" >2.2</text>
+<rect x="132" y="170" width="38" height="38" fill="#0d6470" fill-opacity="0.24" stroke="#f5f8f8" stroke-width="2"/>
+<text x="151.0" y="193.0" font-size="12" font-weight="400" fill="#1b2329" text-anchor="middle" >2.5</text>
+<rect x="170" y="170" width="38" height="38" fill="#0d6470" fill-opacity="0.00" stroke="#f5f8f8" stroke-width="2"/>
+<text x="189.0" y="193.0" font-size="12" font-weight="400" fill="#6b757d" text-anchor="middle" >0</text>
+<text x="125.0" y="222.0" font-size="10" font-weight="400" fill="#6b757d" text-anchor="middle" >darker = closer</text>
+<rect x="250" y="12" width="226" height="222" rx="12" fill="#f5f8f8"/>
+<text x="363.0" y="258.0" font-size="13" font-weight="600" fill="#1b2329" text-anchor="middle" >(b) After merging <tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">1</tspan><tspan dy="-0.28em">​</tspan> and <tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">2</tspan><tspan dy="-0.28em">​</tspan></text>
+<text x="266.0" y="40.0" font-size="11" font-weight="600" fill="#1b2329" text-anchor="start" >Dissimilarity from {<tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">1</tspan><tspan dy="-0.28em">​</tspan>, <tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">2</tspan><tspan dy="-0.28em">​</tspan>}:</text>
+<circle cx="272.0" cy="57.0" r="4" fill="#0d6470"/>
+<text x="282.0" y="61.0" font-size="10.5" font-weight="400" fill="#0d6470" text-anchor="start" >to <tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">3</tspan><tspan dy="-0.28em">​</tspan>: depends on the rule</text>
+<path d="M272 70v12" stroke="#b26b12" stroke-width="1.6" stroke-dasharray="3 2"/>
+<text x="282.0" y="80.0" font-size="10.5" font-weight="400" fill="#b26b12" text-anchor="start" >to <tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">4</tspan><tspan dy="-0.28em">​</tspan>: 2.2 for every rule</text>
+<path d="M272 144H454" stroke="#8a949b" stroke-width="1.2"/>
+<path d="M298.0 144v4" stroke="#8a949b" stroke-width="1.2"/>
+<text x="298.0" y="160.0" font-size="10" font-weight="400" fill="#6b757d" text-anchor="middle" >2</text>
+<path d="M363.0 144v4" stroke="#8a949b" stroke-width="1.2"/>
+<text x="363.0" y="160.0" font-size="10" font-weight="400" fill="#6b757d" text-anchor="middle" >2.5</text>
+<path d="M428.0 144v4" stroke="#8a949b" stroke-width="1.2"/>
+<text x="428.0" y="160.0" font-size="10" font-weight="400" fill="#6b757d" text-anchor="middle" >3</text>
+<path d="M324.0 104V150" stroke="#b26b12" stroke-width="1.6" stroke-dasharray="4 3"/>
+<circle cx="298.0" cy="130.0" r="5" fill="#0d6470"/>
+<text x="298.0" y="118.0" font-size="10" font-weight="600" fill="#0d6470" text-anchor="middle" >single</text>
+<circle cx="363.0" cy="130.0" r="5" fill="#0d6470"/>
+<text x="363.0" y="118.0" font-size="10" font-weight="600" fill="#0d6470" text-anchor="middle" >average</text>
+<circle cx="428.0" cy="130.0" r="5" fill="#0d6470"/>
+<text x="428.0" y="118.0" font-size="10" font-weight="600" fill="#0d6470" text-anchor="middle" >complete</text>
+<text x="363.0" y="186.0" font-size="10.5" font-weight="400" fill="#1b2329" text-anchor="middle" >Single linkage finds <tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">3</tspan><tspan dy="-0.28em">​</tspan> closer</text>
+<text x="363.0" y="200.0" font-size="10.5" font-weight="400" fill="#1b2329" text-anchor="middle" >and merges it next; average and</text>
+<text x="363.0" y="214.0" font-size="10.5" font-weight="400" fill="#1b2329" text-anchor="middle" >complete linkage merge <tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">4</tspan><tspan dy="-0.28em">​</tspan> next.</text>
+<rect x="488" y="12" width="226" height="222" rx="12" fill="#f5f8f8"/>
+<text x="601.0" y="258.0" font-size="13" font-weight="600" fill="#1b2329" text-anchor="middle" >(c) Two different trees</text>
+<path d="M516.0 128.7H537.3" stroke="#0d6470" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M516.0 128.7V162.0" stroke="#0d6470" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M537.3 128.7V162.0" stroke="#0d6470" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M526.7 95.3H558.7" stroke="#1b2329" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M558.7 95.3V162.0" stroke="#1b2329" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M526.7 95.3V128.7" stroke="#1b2329" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M542.7 62.0H580.0" stroke="#1b2329" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M580.0 62.0V162.0" stroke="#1b2329" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M542.7 62.0V95.3" stroke="#1b2329" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M561.3 62.0v-9" stroke="#1b2329" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="516.0" cy="162.0" r="4" fill="#1b2329"/>
+<text x="516.0" y="180.0" font-size="12" font-weight="600" fill="#1b2329" text-anchor="middle" ><tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">1</tspan><tspan dy="-0.28em">​</tspan></text>
+<circle cx="537.3" cy="162.0" r="4" fill="#1b2329"/>
+<text x="537.3" y="180.0" font-size="12" font-weight="600" fill="#1b2329" text-anchor="middle" ><tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">2</tspan><tspan dy="-0.28em">​</tspan></text>
+<circle cx="558.7" cy="162.0" r="4" fill="#1b2329"/>
+<text x="558.7" y="180.0" font-size="12" font-weight="600" fill="#1b2329" text-anchor="middle" ><tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">3</tspan><tspan dy="-0.28em">​</tspan></text>
+<circle cx="580.0" cy="162.0" r="4" fill="#1b2329"/>
+<text x="580.0" y="180.0" font-size="12" font-weight="600" fill="#1b2329" text-anchor="middle" ><tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">4</tspan><tspan dy="-0.28em">​</tspan></text>
+<path d="M622.0 128.7H643.3" stroke="#0d6470" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M622.0 128.7V162.0" stroke="#0d6470" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M643.3 128.7V162.0" stroke="#0d6470" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M632.7 95.3H664.7" stroke="#1b2329" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M664.7 95.3V162.0" stroke="#1b2329" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M632.7 95.3V128.7" stroke="#1b2329" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M648.7 62.0H686.0" stroke="#1b2329" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M686.0 62.0V162.0" stroke="#1b2329" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M648.7 62.0V95.3" stroke="#1b2329" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M667.3 62.0v-9" stroke="#1b2329" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="622.0" cy="162.0" r="4" fill="#1b2329"/>
+<text x="622.0" y="180.0" font-size="12" font-weight="600" fill="#1b2329" text-anchor="middle" ><tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">1</tspan><tspan dy="-0.28em">​</tspan></text>
+<circle cx="643.3" cy="162.0" r="4" fill="#1b2329"/>
+<text x="643.3" y="180.0" font-size="12" font-weight="600" fill="#1b2329" text-anchor="middle" ><tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">2</tspan><tspan dy="-0.28em">​</tspan></text>
+<circle cx="664.7" cy="162.0" r="4" fill="#1b2329"/>
+<text x="664.7" y="180.0" font-size="12" font-weight="600" fill="#1b2329" text-anchor="middle" ><tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">4</tspan><tspan dy="-0.28em">​</tspan></text>
+<circle cx="686.0" cy="162.0" r="4" fill="#1b2329"/>
+<text x="686.0" y="180.0" font-size="12" font-weight="600" fill="#1b2329" text-anchor="middle" ><tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">3</tspan><tspan dy="-0.28em">​</tspan></text>
+<text x="548.0" y="208.0" font-size="11" font-weight="600" fill="#1b2329" text-anchor="middle" >single</text>
+<text x="654.0" y="208.0" font-size="11" font-weight="600" fill="#1b2329" text-anchor="middle" >average, complete</text>
+</svg>

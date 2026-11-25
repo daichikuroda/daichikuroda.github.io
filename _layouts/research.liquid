@@ -81,7 +81,10 @@
       <header class="site-header">
         <a class="monogram" href="{{ '/' | relative_url }}" aria-label="{{ profile.name }} — home">dk<span aria-hidden="true">.</span></a>
         <nav class="site-nav" aria-label="Main">
-          {%- assign research_page = site.pages | where: 'layout', 'topic' | first -%}
+          {%- assign research_page = site.pages | where: 'research_index', true | first -%}
+          {%- unless research_page -%}
+            {%- assign research_page = site.pages | where: 'layout', 'topic' | first -%}
+          {%- endunless -%}
           {%- if research_page %}
             <a
               href="{{ research_page.url | relative_url }}"

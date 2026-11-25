@@ -4,11 +4,18 @@ layout: research
 {%- include site-data.liquid -%}
 {%- assign related = site.data.research.papers | where_exp: 'p', 'p.topics contains page.topic' -%}
 {%- assign related_count = related | size -%}
+{%- if page.parent -%}
+  {%- assign parent_page = site.pages | where: 'url', page.parent | first -%}
+{%- endif -%}
 <article class="topic">
   <header class="topic-header">
     <div>
       <p class="eyebrow">
-        Research
+        {%- if parent_page -%}
+          <a href="{{ parent_page.url | relative_url }}">Research · {{ parent_page.title }}</a>
+        {%- else -%}
+          Research
+        {%- endif -%}
         {%- if page.published == false -%}
           <span class="draft-tag">Unpublished draft</span>
         {%- endif %}
@@ -37,5 +44,9 @@ layout: research
       {% include research-papers.liquid topic=page.topic compact=true %}
     </section>
   {%- endif %}
-  <a class="back-link" href="{{ '/' | relative_url }}">← Back to the homepage</a>
+  {%- if parent_page %}
+    <a class="back-link" href="{{ parent_page.url | relative_url }}">← {{ parent_page.title }}: overview</a>
+  {%- else %}
+    <a class="back-link" href="{{ '/' | relative_url }}">← Back to the homepage</a>
+  {%- endif %}
 </article>

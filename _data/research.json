@@ -2,19 +2,20 @@
   "papers": [
     {
       "key": "dreveton2026hierarchical",
-      "title": "Hierarchical Linkage Clustering Beyond Binary Trees and Ultrametrics",
-      "authors": "Maximilien Dreveton, Matthias Grossglauser, Daichi Kuroda, Patrick Thiran",
+      "title": "Recovering the Apresjan Hierarchy Using Linkage-Based Clustering",
+      "authors": "Maximilien Dreveton, Daichi Kuroda, Matthias Grossglauser, Patrick Thiran",
       "equal": ["Maximilien Dreveton", "Daichi Kuroda"],
       "year": 2026,
       "label": "NeurIPS 2026",
       "venue": "Advances in Neural Information Processing Systems (NeurIPS 2026)",
-      "topics": ["hierarchical-clustering"],
-      "summary": "Introduces valid hierarchies and a linkage followed by pruning procedure that recovers the finest valid hierarchy under precise conditions.",
+      "topics": ["hierarchical-clustering", "linkage"],
+      "summary": "Characterizes exactly which linkage rules find every locally well-separated (valid) cluster: after pruning, all of them return the Apresjan hierarchy. Single, complete and average linkage qualify; Ward, centroid and median linkage do not.",
       "url": "https://arxiv.org/abs/2511.18056",
       "pdf": "https://arxiv.org/pdf/2511.18056",
+      "code": "https://github.com/daichikuroda/Recovering_Apresjan",
       "booktitle": "Advances in Neural Information Processing Systems",
       "eprint": "2511.18056",
-      "bibtex": "@inproceedings{dreveton2026hierarchical,\n  title={Hierarchical Linkage Clustering Beyond Binary Trees and Ultrametrics},\n  author={Dreveton, Maximilien and Grossglauser, Matthias and Kuroda, Daichi and Thiran, Patrick},\n  booktitle={Advances in Neural Information Processing Systems},\n  year={2026},\n  url={https://arxiv.org/abs/2511.18056}\n}\n"
+      "bibtex": "@inproceedings{dreveton2026hierarchical,\n  title={Recovering the Apresjan Hierarchy Using Linkage-Based Clustering},\n  author={Dreveton, Maximilien and Kuroda, Daichi and Grossglauser, Matthias and Thiran, Patrick},\n  booktitle={Advances in Neural Information Processing Systems},\n  year={2026},\n  url={https://arxiv.org/abs/2511.18056}\n}\n"
     },
     {
       "key": "kuroda2026hierarchical",
@@ -23,7 +24,7 @@
       "year": 2026,
       "label": "Preprint",
       "preprint": true,
-      "topics": ["hierarchical-clustering"],
+      "topics": ["hierarchical-clustering", "axioms"],
       "summary": "Shows that hierarchical analogues of richness, consistency, and scale invariance can hold jointly, and characterizes the resulting methods.",
       "url": "https://arxiv.org/abs/2609.11173",
       "pdf": "https://arxiv.org/pdf/2609.11173",
