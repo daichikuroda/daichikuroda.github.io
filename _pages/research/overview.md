@@ -46,7 +46,7 @@ Flat clustering is not: Kleinberg proved that no clustering method can satisfy t
 
 ## Which linkage rule should we use?
 
-The axiomatic study starts from requirements on clustering methods. This project starts instead from the clusters themselves. A cluster is *locally well separated* if each of its points is closer to every other point of the cluster than to any point outside it. This starting point is more constrained, since not every meaningful cluster passes the test. But a cluster that does pass is clearly supported by the data, so a good method should find it.
+Our second project takes a different route. Instead of starting from requirements on clustering methods, as in the axiomatic study, we start from the clusters themselves. A cluster is *locally well separated* if each of its points is closer to every other point of the cluster than to any point outside it. This starting point is more constrained, since not every meaningful cluster passes the test. But a cluster that does pass is clearly supported by the data, so a good method should find it.
 
 We use this test to compare the variants of linkage, the most popular hierarchical clustering method, which build different trees from the same data. We characterize exactly which variants are guaranteed to find every locally well-separated cluster: single, complete and average linkage are; Ward's, centroid and median linkage are not. And once the clusters that are not locally well separated are pruned, all the guaranteed variants return the same tree (Figure 3).
 
