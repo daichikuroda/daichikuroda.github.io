@@ -35,7 +35,7 @@ Each merge creates a new cluster, and linkage then needs the dissimilarity betwe
 
 You can try it below. Move the slider, or press Play, to build the tree one merge at a time, switch between rules, and drag the points.
 
-{% include linkage-demo.liquid caption="**Interactive figure.** Linkage on 14 points. At each step, the two closest clusters merge: the shaded groups are the clusters formed so far, with the current ones darker, and the tree on the right grows by one merge. Switch the rule: single linkage attaches the chain of middle points and the bottom group to the top-left group, whereas average and complete linkage attach them to the top-right group. Teal marks the clusters that are locally well separated (defined below). Tick the pruning box to remove the other clusters: the three rules then give the same tree." %}
+{% include linkage-demo.liquid %}
 
 The choice matters. In Figure 1, every rule first merges $$x_1$$ and $$x_2$$, the closest pair, but the rules then disagree on how far this new cluster is from $$x_3$$, and they build different trees.
 
