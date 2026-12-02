@@ -13,8 +13,8 @@ topic: linkage # papers in _data/research.json with this topic are listed at the
 math: true
 scripts: [linkage-demo] # the interactive figure
 
-# Set to `true` to show this page on the live site.
-published: false
+# Set to `false` to hide this page from the live site.
+published: true
 ---
 
 {% comment %}

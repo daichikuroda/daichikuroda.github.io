@@ -11,8 +11,8 @@ description: >-
   and which linkage rules find every locally well-separated cluster.
 topic: hierarchical-clustering # papers in _data/research.json with this topic are listed at the bottom
 
-# Set to `true` to show this page on the live site (the "Research" menu link then opens it).
-published: false
+# Set to `false` to hide this page from the live site.
+published: true
 ---
 
 {% comment %}
