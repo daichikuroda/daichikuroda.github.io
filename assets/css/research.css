@@ -1017,6 +1017,126 @@ mjx-container[display="true"] {
   font-weight: 600;
 }
 
+/* 11. Interactive linkage demo (_includes/linkage-demo.liquid, assets/js/linkage-demo.js) */
+.linkage-demo {
+  margin: 32px 0;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg-raised);
+  font-family: var(--sans);
+}
+.ld-panels {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.ld-panel svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  touch-action: none;
+}
+.ld-panel-title {
+  margin-bottom: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+.ld-panel-title span {
+  font-weight: 400;
+}
+.ld-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  margin-top: 12px;
+  font-size: 0.875rem;
+}
+.ld-seg {
+  display: inline-flex;
+  overflow: hidden;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+}
+.ld-seg button {
+  padding: 4px 12px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+.ld-seg button[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--bg-raised);
+}
+.ld-step {
+  display: flex;
+  flex: 1 1 240px;
+  align-items: center;
+  gap: 10px;
+}
+.ld-step input {
+  flex: 1;
+  accent-color: var(--accent);
+}
+.ld-step output {
+  min-width: 3.5em;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.ld-btn {
+  padding: 4px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: transparent;
+  cursor: pointer;
+}
+.ld-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+.ld-check input {
+  accent-color: var(--accent);
+}
+.ld-status {
+  min-height: 2.8em;
+  margin-top: 12px;
+  font-size: 0.875rem;
+}
+.ld-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.ld-swatch {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 6px;
+  border-radius: 3px;
+  background: var(--faint);
+  opacity: 0.6;
+  vertical-align: -1px;
+}
+.ld-swatch.is-valid {
+  background: var(--accent);
+}
+.linkage-demo figcaption {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+@media (max-width: 640px) {
+  .ld-panels {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* 10. Draft & preview aids (development builds only) --------------------- */
 .preview-banner {
   padding: 8px 16px;

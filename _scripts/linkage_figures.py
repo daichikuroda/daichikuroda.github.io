@@ -1,8 +1,9 @@
 """Generate the figures of the linkage research page (/research/linkage/).
 
 Usage (from the repository root):  python3 _scripts/linkage_figures.py assets/img/research
-Writes linkage-rules.svg (Figure 1), local-separation.svg (Figure 3), pruning.svg (Figure 4)
-and linkage-conditions.svg (Figure 5); Figure 2 comes from _scripts/linkage_dendrograms.py. The four-point example is Example 1 of the paper
+Writes linkage-rules.svg (Figure 1), local-separation.svg (Figure 3) and linkage-conditions.svg (Figure 4)
+of that page, and pruning.svg (Figure 3 of the overview, /research/); Figure 2 comes from
+_scripts/linkage_dendrograms.py. The four-point example is Example 1 of the paper
 (Dreveton, Kuroda, Grossglauser & Thiran, NeurIPS 2026). Every claim drawn is checked below.
 """
 import itertools, math, sys
@@ -288,7 +289,7 @@ svg.append("</svg>")
 open(f"{OUT}/local-separation.svg", "w").write("\n".join(svg) + "\n")
 
 
-# ---------------------------------------------------------------- Figure 4: linkage, then pruning
+# ---------------------------------------------------------------- pruning (Figure 3 of the overview page)
 W, H = 720, 244
 svg = head(W, H, "Pruning makes the trees of different linkage rules agree",
            "Three panels. (a) The single linkage tree of the four-point example contains the cluster {x1, x2, x3}, which is not locally well separated. "
@@ -324,7 +325,7 @@ svg.append("</svg>")
 open(f"{OUT}/pruning.svg", "w").write("\n".join(svg) + "\n")
 
 
-# ---------------------------------------------------------------- Figure 5: the two conditions
+# ---------------------------------------------------------------- Figure 4: the two conditions
 W, H = 720, 340
 svg = head(W, H, "The two conditions on a linkage rule",
            "Three panels. (a) Monotonicity across merges: A, B and C are closer to one another than to D; after A and B merge, the merged cluster and C are still closer to each other than to D. "

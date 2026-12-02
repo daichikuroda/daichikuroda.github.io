@@ -1,0 +1,41 @@
+{%- comment -%}
+  Interactive linkage demo (used on /research/linkage/). The logic is in assets/js/linkage-demo.js,
+  loaded by pages whose front matter has `scripts: [linkage-demo]`. Styles: section 11 of research.css.
+{%- endcomment -%}
+<figure class="linkage-demo" data-linkage-demo markdown="0">
+  <div class="ld-panels">
+    <div class="ld-panel">
+      <p class="ld-panel-title">Data <span>(drag the points)</span></p>
+      <svg data-ld-scatter viewBox="0 0 100 80" role="img" aria-label="Fourteen points in the plane; the current clusters are shaded."></svg>
+    </div>
+    <div class="ld-panel">
+      <p class="ld-panel-title">Tree built so far</p>
+      <svg data-ld-tree viewBox="0 0 320 256" role="img" aria-label="The linkage tree built so far."></svg>
+    </div>
+  </div>
+  <div class="ld-controls">
+    <div class="ld-seg" role="group" aria-label="Linkage rule">
+      <button type="button" data-rule="single" aria-pressed="true">Single</button>
+      <button type="button" data-rule="average" aria-pressed="false">Average</button>
+      <button type="button" data-rule="complete" aria-pressed="false">Complete</button>
+    </div>
+    <div class="ld-step">
+      <button type="button" class="ld-btn" data-ld-play aria-label="Play">Play</button>
+      <input type="range" min="0" max="13" value="0" step="1" data-ld-slider aria-label="Merge step">
+      <output data-ld-stepout>0 / 13</output>
+    </div>
+  </div>
+  <div class="ld-controls">
+    <label class="ld-check"><input type="checkbox" data-ld-prune> Prune the clusters that are not locally well separated</label>
+    <button type="button" class="ld-btn" data-ld-reset>Reset points</button>
+  </div>
+  <p class="ld-status" data-ld-status aria-live="polite">Start: every point is a cluster of its own.</p>
+  <p class="ld-legend">
+    <span><span class="ld-swatch is-valid"></span>locally well separated</span>
+    <span><span class="ld-swatch"></span>not locally well separated</span>
+  </p>
+  <noscript><p class="ld-status">This interactive figure needs JavaScript.</p></noscript>
+  {%- if include.caption %}
+    <figcaption>{{ include.caption | markdownify | remove: '<p>' | remove: '</p>' | strip }}</figcaption>
+  {%- endif %}
+</figure>
