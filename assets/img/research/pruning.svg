@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 244" font-family="Inter, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Pruning makes the trees of different linkage rules agree</title>
+<desc id="d">Three panels. (a) The single linkage tree of the four-point example contains the cluster {x1, x2, x3}, which is not locally well separated. (b) The average and complete linkage tree contains {x1, x2, x4}, which is not locally well separated either. (c) Removing these clusters gives the same tree in both cases: x1 and x2 merge, then all four points merge at once.</desc>
+<rect width="720" height="244" rx="12" fill="#ffffff"/>
+<defs><marker id="arrL" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b757d"/></marker></defs>
+<rect x="12" y="12" width="226" height="196" rx="12" fill="#f5f8f8"/>
+<text x="125.0" y="232.0" font-size="13" font-weight="600" fill="#1b2329" text-anchor="middle" >(a) Single linkage</text>
+<path d="M63.0 110.7H104.3" stroke="#0d6470" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M63.0 110.7V142.0" stroke="#0d6470" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M104.3 110.7V142.0" stroke="#0d6470" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M83.7 79.3H145.7" stroke="#b8433a" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<path d="M145.7 79.3V142.0" stroke="#b8433a" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<path d="M83.7 79.3V110.7" stroke="#b8433a" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<path d="M114.7 48.0H187.0" stroke="#1b2329" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M187.0 48.0V142.0" stroke="#1b2329" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M114.7 48.0V79.3" stroke="#1b2329" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M150.8 48.0v-9" stroke="#1b2329" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="63.0" cy="142.0" r="4" fill="#1b2329"/>
+<text x="63.0" y="160.0" font-size="12" font-weight="600" fill="#1b2329" text-anchor="middle" ><tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">1</tspan><tspan dy="-0.28em">​</tspan></text>
+<circle cx="104.3" cy="142.0" r="4" fill="#1b2329"/>
+<text x="104.3" y="160.0" font-size="12" font-weight="600" fill="#1b2329" text-anchor="middle" ><tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">2</tspan><tspan dy="-0.28em">​</tspan></text>
+<circle cx="145.7" cy="142.0" r="4" fill="#1b2329"/>
+<text x="145.7" y="160.0" font-size="12" font-weight="600" fill="#1b2329" text-anchor="middle" ><tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">3</tspan><tspan dy="-0.28em">​</tspan></text>
+<circle cx="187.0" cy="142.0" r="4" fill="#1b2329"/>
+<text x="187.0" y="160.0" font-size="12" font-weight="600" fill="#1b2329" text-anchor="middle" ><tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">4</tspan><tspan dy="-0.28em">​</tspan></text>
+<path d="M108.7 73.3l12 12M120.7 73.3l-12 12" stroke="#b8433a" stroke-width="2.4" stroke-linecap="round"/>
+<text x="125.0" y="178.0" font-size="10.5" font-weight="400" fill="#b8433a" text-anchor="middle" ><tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">2</tspan><tspan dy="-0.28em">​</tspan> is closer to <tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">4</tspan><tspan dy="-0.28em">​</tspan> (2.2)</text>
+<text x="125.0" y="192.0" font-size="10.5" font-weight="400" fill="#b8433a" text-anchor="middle" >than to <tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">3</tspan><tspan dy="-0.28em">​</tspan> (3)</text>
+<rect x="250" y="12" width="226" height="196" rx="12" fill="#f5f8f8"/>
+<text x="363.0" y="232.0" font-size="13" font-weight="600" fill="#1b2329" text-anchor="middle" >(b) Average, complete</text>
+<path d="M301.0 110.7H342.3" stroke="#0d6470" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M301.0 110.7V142.0" stroke="#0d6470" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M342.3 110.7V142.0" stroke="#0d6470" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M321.7 79.3H383.7" stroke="#b8433a" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<path d="M383.7 79.3V142.0" stroke="#b8433a" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<path d="M321.7 79.3V110.7" stroke="#b8433a" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<path d="M352.7 48.0H425.0" stroke="#1b2329" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M425.0 48.0V142.0" stroke="#1b2329" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M352.7 48.0V79.3" stroke="#1b2329" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M388.8 48.0v-9" stroke="#1b2329" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="301.0" cy="142.0" r="4" fill="#1b2329"/>
+<text x="301.0" y="160.0" font-size="12" font-weight="600" fill="#1b2329" text-anchor="middle" ><tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">1</tspan><tspan dy="-0.28em">​</tspan></text>
+<circle cx="342.3" cy="142.0" r="4" fill="#1b2329"/>
+<text x="342.3" y="160.0" font-size="12" font-weight="600" fill="#1b2329" text-anchor="middle" ><tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">2</tspan><tspan dy="-0.28em">​</tspan></text>
+<circle cx="383.7" cy="142.0" r="4" fill="#1b2329"/>
+<text x="383.7" y="160.0" font-size="12" font-weight="600" fill="#1b2329" text-anchor="middle" ><tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">4</tspan><tspan dy="-0.28em">​</tspan></text>
+<circle cx="425.0" cy="142.0" r="4" fill="#1b2329"/>
+<text x="425.0" y="160.0" font-size="12" font-weight="600" fill="#1b2329" text-anchor="middle" ><tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">3</tspan><tspan dy="-0.28em">​</tspan></text>
+<path d="M346.7 73.3l12 12M358.7 73.3l-12 12" stroke="#b8433a" stroke-width="2.4" stroke-linecap="round"/>
+<text x="363.0" y="178.0" font-size="10.5" font-weight="400" fill="#b8433a" text-anchor="middle" ><tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">1</tspan><tspan dy="-0.28em">​</tspan> is closer to <tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">3</tspan><tspan dy="-0.28em">​</tspan> (2)</text>
+<text x="363.0" y="192.0" font-size="10.5" font-weight="400" fill="#b8433a" text-anchor="middle" >than to <tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">4</tspan><tspan dy="-0.28em">​</tspan> (2.2)</text>
+<rect x="488" y="12" width="226" height="196" rx="12" fill="#f5f8f8"/>
+<text x="601.0" y="232.0" font-size="13" font-weight="600" fill="#1b2329" text-anchor="middle" >(c) After pruning: the same tree</text>
+<path d="M539.0 110.7H580.3" stroke="#0d6470" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M539.0 110.7V142.0" stroke="#0d6470" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M580.3 110.7V142.0" stroke="#0d6470" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M559.7 48.0H663.0" stroke="#1b2329" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M621.7 48.0V142.0" stroke="#1b2329" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M663.0 48.0V142.0" stroke="#1b2329" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M559.7 48.0V110.7" stroke="#1b2329" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M614.8 48.0v-9" stroke="#1b2329" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="539.0" cy="142.0" r="4" fill="#1b2329"/>
+<text x="539.0" y="160.0" font-size="12" font-weight="600" fill="#1b2329" text-anchor="middle" ><tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">1</tspan><tspan dy="-0.28em">​</tspan></text>
+<circle cx="580.3" cy="142.0" r="4" fill="#1b2329"/>
+<text x="580.3" y="160.0" font-size="12" font-weight="600" fill="#1b2329" text-anchor="middle" ><tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">2</tspan><tspan dy="-0.28em">​</tspan></text>
+<circle cx="621.7" cy="142.0" r="4" fill="#1b2329"/>
+<text x="621.7" y="160.0" font-size="12" font-weight="600" fill="#1b2329" text-anchor="middle" ><tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">3</tspan><tspan dy="-0.28em">​</tspan></text>
+<circle cx="663.0" cy="142.0" r="4" fill="#1b2329"/>
+<text x="663.0" y="160.0" font-size="12" font-weight="600" fill="#1b2329" text-anchor="middle" ><tspan font-style="italic">x</tspan><tspan font-size="0.72em" dy="0.28em">4</tspan><tspan dy="-0.28em">​</tspan></text>
+<text x="601.0" y="178.0" font-size="10.5" font-weight="400" fill="#1b2329" text-anchor="middle" >Not binary: three branches</text>
+<text x="601.0" y="192.0" font-size="10.5" font-weight="400" fill="#1b2329" text-anchor="middle" >meet at the top.</text>
+</svg>

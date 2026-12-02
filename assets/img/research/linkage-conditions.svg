@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" font-family="Inter, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">The two conditions on a linkage rule</title>
+<desc id="d">Three panels. (a) Monotonicity across merges: A, B and C are closer to one another than to D; after A and B merge, the merged cluster and C are still closer to each other than to D. (b) Dominance preservation: A and B are closer to each other than to C or D; after C and D merge, A and B are still closer to each other than to the merged cluster. (c) Centroid linkage breaks the second condition: the centroid of C and D lands closer to A than B is, so A joins C and D and the cluster {A, B} is never formed.</desc>
+<rect width="720" height="340" rx="12" fill="#ffffff"/>
+<defs><marker id="arrL" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b757d"/></marker></defs>
+<rect x="12" y="12" width="226" height="292" rx="12" fill="#f5f8f8"/>
+<text x="125.0" y="328.0" font-size="13" font-weight="600" fill="#1b2329" text-anchor="middle" >(a) Monotonicity across merges</text>
+<text x="26.0" y="34.0" font-size="11" font-weight="600" fill="#6b757d" text-anchor="start" >Before</text>
+<path d="M67.4 70.2L92.6 83.8" stroke="#0d6470" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M67.4 109.8L92.6 96.2" stroke="#0d6470" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M117.0 90.0L189.0 90.0" stroke="#6b757d" stroke-width="1.6" stroke-dasharray="4 3" stroke-linecap="round"/>
+<path d="M68.8 66.3L189.2 87.7" stroke="#6b757d" stroke-width="1.6" stroke-dasharray="4 3" stroke-linecap="round"/>
+<path d="M68.8 113.7L189.2 92.3" stroke="#6b757d" stroke-width="1.6" stroke-dasharray="4 3" stroke-linecap="round"/>
+<circle cx="56.0" cy="64.0" r="13" fill="#0d6470" fill-opacity=".14" stroke="#0d6470" stroke-opacity=".8" stroke-width="1.4"/>
+<text x="56.0" y="68.5" font-size="12" font-weight="700" fill="#0d6470" text-anchor="middle" >A</text>
+<circle cx="56.0" cy="116.0" r="13" fill="#0d6470" fill-opacity=".14" stroke="#0d6470" stroke-opacity=".8" stroke-width="1.4"/>
+<text x="56.0" y="120.5" font-size="12" font-weight="700" fill="#0d6470" text-anchor="middle" >B</text>
+<circle cx="104.0" cy="90.0" r="13" fill="#0d6470" fill-opacity=".14" stroke="#0d6470" stroke-opacity=".8" stroke-width="1.4"/>
+<text x="104.0" y="94.5" font-size="12" font-weight="700" fill="#0d6470" text-anchor="middle" >C</text>
+<circle cx="202.0" cy="90.0" r="13" fill="#b26b12" fill-opacity=".14" stroke="#b26b12" stroke-opacity=".8" stroke-width="1.4"/>
+<text x="202.0" y="94.5" font-size="12" font-weight="700" fill="#b26b12" text-anchor="middle" >D</text>
+<path d="M125 140L125 162" stroke="#6b757d" stroke-width="1.6" marker-end="url(#arrL)"/>
+<text x="134.0" y="155.0" font-size="10" font-weight="400" fill="#6b757d" text-anchor="start" >merge A and B</text>
+<text x="26.0" y="174.0" font-size="11" font-weight="600" fill="#6b757d" text-anchor="start" >After</text>
+<path d="M84.0 208.0L103.0 208.0" stroke="#0d6470" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M129.0 208.0L189.0 208.0" stroke="#6b757d" stroke-width="1.6" stroke-dasharray="4 3" stroke-linecap="round"/>
+<path d="M62.0 230.0C102.0 254.0 162.0 254.0 202.0 221.0" fill="none" stroke="#6b757d" stroke-width="1.6" stroke-dasharray="4 3"/>
+<ellipse cx="62" cy="208" rx="22" ry="19" fill="#0d6470" fill-opacity=".14" stroke="#0d6470" stroke-opacity=".8" stroke-width="1.4"/>
+<text x="62.0" y="212.5" font-size="12" font-weight="700" fill="#0d6470" text-anchor="middle" >A∪B</text>
+<circle cx="116.0" cy="208.0" r="13" fill="#0d6470" fill-opacity=".14" stroke="#0d6470" stroke-opacity=".8" stroke-width="1.4"/>
+<text x="116.0" y="212.5" font-size="12" font-weight="700" fill="#0d6470" text-anchor="middle" >C</text>
+<circle cx="202.0" cy="208.0" r="13" fill="#b26b12" fill-opacity=".14" stroke="#b26b12" stroke-opacity=".8" stroke-width="1.4"/>
+<text x="202.0" y="212.5" font-size="12" font-weight="700" fill="#b26b12" text-anchor="middle" >D</text>
+<text x="125.0" y="274.0" font-size="10.5" font-weight="400" fill="#1b2329" text-anchor="middle" >A∪B is still closer to C than to D,</text>
+<text x="125.0" y="288.0" font-size="10.5" font-weight="400" fill="#1b2329" text-anchor="middle" >and C closer to A∪B than to D.</text>
+<rect x="250" y="12" width="226" height="292" rx="12" fill="#f5f8f8"/>
+<text x="363.0" y="328.0" font-size="13" font-weight="600" fill="#1b2329" text-anchor="middle" >(b) Dominance preservation</text>
+<text x="264.0" y="34.0" font-size="11" font-weight="600" fill="#6b757d" text-anchor="start" >Before</text>
+<path d="M300.0 85.0L300.0 103.0" stroke="#0d6470" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M312.9 70.7L387.1 63.3" stroke="#6b757d" stroke-width="1.6" stroke-dasharray="4 3" stroke-linecap="round"/>
+<path d="M312.3 76.2L415.7 111.8" stroke="#6b757d" stroke-width="1.6" stroke-dasharray="4 3" stroke-linecap="round"/>
+<path d="M311.4 109.8L388.6 68.2" stroke="#6b757d" stroke-width="1.6" stroke-dasharray="4 3" stroke-linecap="round"/>
+<path d="M313.0 116.0L415.0 116.0" stroke="#6b757d" stroke-width="1.6" stroke-dasharray="4 3" stroke-linecap="round"/>
+<circle cx="300.0" cy="72.0" r="13" fill="#0d6470" fill-opacity=".14" stroke="#0d6470" stroke-opacity=".8" stroke-width="1.4"/>
+<text x="300.0" y="76.5" font-size="12" font-weight="700" fill="#0d6470" text-anchor="middle" >A</text>
+<circle cx="300.0" cy="116.0" r="13" fill="#0d6470" fill-opacity=".14" stroke="#0d6470" stroke-opacity=".8" stroke-width="1.4"/>
+<text x="300.0" y="120.5" font-size="12" font-weight="700" fill="#0d6470" text-anchor="middle" >B</text>
+<circle cx="400.0" cy="62.0" r="13" fill="#b26b12" fill-opacity=".14" stroke="#b26b12" stroke-opacity=".8" stroke-width="1.4"/>
+<text x="400.0" y="66.5" font-size="12" font-weight="700" fill="#b26b12" text-anchor="middle" >C</text>
+<circle cx="428.0" cy="116.0" r="13" fill="#b26b12" fill-opacity=".14" stroke="#b26b12" stroke-opacity=".8" stroke-width="1.4"/>
+<text x="428.0" y="120.5" font-size="12" font-weight="700" fill="#b26b12" text-anchor="middle" >D</text>
+<path d="M363 140L363 162" stroke="#6b757d" stroke-width="1.6" marker-end="url(#arrL)"/>
+<text x="372.0" y="155.0" font-size="10" font-weight="400" fill="#6b757d" text-anchor="start" >merge C and D</text>
+<text x="264.0" y="174.0" font-size="11" font-weight="600" fill="#6b757d" text-anchor="start" >After</text>
+<path d="M300.0 205.0L300.0 223.0" stroke="#0d6470" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M312.8 194.3L387.4 207.5" stroke="#6b757d" stroke-width="1.6" stroke-dasharray="4 3" stroke-linecap="round"/>
+<path d="M312.7 233.3L387.6 217.4" stroke="#6b757d" stroke-width="1.6" stroke-dasharray="4 3" stroke-linecap="round"/>
+<circle cx="300.0" cy="192.0" r="13" fill="#0d6470" fill-opacity=".14" stroke="#0d6470" stroke-opacity=".8" stroke-width="1.4"/>
+<text x="300.0" y="196.5" font-size="12" font-weight="700" fill="#0d6470" text-anchor="middle" >A</text>
+<circle cx="300.0" cy="236.0" r="13" fill="#0d6470" fill-opacity=".14" stroke="#0d6470" stroke-opacity=".8" stroke-width="1.4"/>
+<text x="300.0" y="240.5" font-size="12" font-weight="700" fill="#0d6470" text-anchor="middle" >B</text>
+<ellipse cx="413.0" cy="212.0" rx="34.1" ry="15" transform="rotate(47.1 413.0 212.0)" fill="#b26b12" fill-opacity=".14" stroke="#b26b12" stroke-opacity=".8" stroke-width="1.4"/>
+<text x="413.0" y="216.5" font-size="12" font-weight="700" fill="#b26b12" text-anchor="middle" >C∪D</text>
+<text x="363.0" y="274.0" font-size="10.5" font-weight="400" fill="#1b2329" text-anchor="middle" >A and B are still closer to each other</text>
+<text x="363.0" y="288.0" font-size="10.5" font-weight="400" fill="#1b2329" text-anchor="middle" >than to C∪D.</text>
+<rect x="488" y="12" width="226" height="292" rx="12" fill="#f5f8f8"/>
+<text x="601.0" y="328.0" font-size="13" font-weight="600" fill="#1b2329" text-anchor="middle" >(c) Centroid linkage breaks (b)</text>
+<path d="M601.0 130.0L601.0 201.4" stroke="#0d6470" stroke-width="2" stroke-linecap="round"/>
+<path d="M601.0 130.0L567.0 62.0" stroke="#6b757d" stroke-width="1.8" stroke-dasharray="4 3" stroke-linecap="round"/>
+<path d="M601.0 130.0L635.0 62.0" stroke="#6b757d" stroke-width="1.8" stroke-dasharray="4 3" stroke-linecap="round"/>
+<path d="M601.0 130.0L601.0 62.0" stroke="#b8433a" stroke-width="2" stroke-dasharray="4 3" stroke-linecap="round"/>
+<path d="M567.0 62.0L635.0 62.0" stroke="#b26b12" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="601.0" cy="130.0" r="5" fill="#0d6470"/>
+<circle cx="601.0" cy="201.4" r="5" fill="#0d6470"/>
+<circle cx="567.0" cy="62.0" r="5" fill="#b26b12"/>
+<circle cx="635.0" cy="62.0" r="5" fill="#b26b12"/>
+<path d="M596.0 57.0l10 10M606.0 57.0l-10 10" stroke="#b8433a" stroke-width="2.2" stroke-linecap="round"/>
+<text x="615.0" y="135.0" font-size="12" font-weight="700" fill="#0d6470" text-anchor="middle" >A</text>
+<text x="615.0" y="206.4" font-size="12" font-weight="700" fill="#0d6470" text-anchor="middle" >B</text>
+<text x="553.0" y="67.0" font-size="12" font-weight="700" fill="#b26b12" text-anchor="middle" >C</text>
+<text x="649.0" y="67.0" font-size="12" font-weight="700" fill="#b26b12" text-anchor="middle" >D</text>
+<text x="601.0" y="52.0" font-size="10" font-weight="600" fill="#b8433a" text-anchor="middle" >centroid of C∪D</text>
+<text x="601.0" y="260.0" font-size="10.5" font-weight="400" fill="#1b2329" text-anchor="middle" >The centroid of C∪D is closer to A</text>
+<text x="601.0" y="274.0" font-size="10.5" font-weight="400" fill="#1b2329" text-anchor="middle" >than B is, so A joins C∪D</text>
+<text x="601.0" y="288.0" font-size="10.5" font-weight="400" fill="#1b2329" text-anchor="middle" >and {A, B} is never formed.</text>
+</svg>
