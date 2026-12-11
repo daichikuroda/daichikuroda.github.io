@@ -48,9 +48,11 @@ Hierarchical clustering generalizes clustering: instead of a single partition, i
 
 Beyond these known advantages, my collaborators and I show that hierarchical clustering is a **well-posed** problem ([Kuroda, Dreveton, Grossglauser & Thiran, 2026](#kuroda2026hierarchical)): hierarchical versions of Kleinberg's three requirements, which no flat clustering method can satisfy together, can all be satisfied by hierarchical clustering methods. We call these methods *admissible*, and there are infinitely many of them.
 
-Furthermore, there is no single best way to cluster hierarchically. Some admissible methods find more clusters than others, but no method finds all the clusters that the others find. Instead, there are infinitely many "best" methods, and on some data they find clusters that cannot belong to the same tree. These methods are therefore genuinely different, which is useful in practice: it leaves room to choose the method that best suits the task at hand. Yet they do not disagree arbitrarily. Every admissible method contains a common backbone of well-separated clusters, and admissible methods differ only in how much additional structure they reveal beyond it. Figure 3 illustrates this.
+Furthermore, there is no single best way to cluster hierarchically. Some admissible methods find more clusters than others, but no method finds all the clusters that the others find. Instead, there are infinitely many "best" methods, and on some data they find clusters that cannot belong to the same tree. Yet they do not disagree arbitrarily. Every admissible method contains a common backbone of well-separated clusters, and admissible methods differ only in how much additional structure they reveal beyond it. Figure 3 illustrates this.
 
 {% include research-figure.liquid src="/assets/img/research/backbone.svg" alt="Four panels: data with two well-separated groups A and B, the backbone tree, and two admissible trees that group the middle sub-group of B differently." caption="**Figure 3.** Schematic illustration. (a) Two well-separated groups, A and B. Inside A, the sub-groups A1 and A2 are clearly separated; inside B, the middle sub-group B2 is about as close to B1 as to B3. (b) The backbone: the clusters that are well separated from the rest of the data (each leaf is one small group of points). Admissible methods contain them once the separation is large enough. (c, d) Admissible methods may reveal further clusters, and they need not agree on them: here one groups B2 with B1, the other B2 with B3. No hierarchy can contain both answers. Figure 9 shows a concrete instance from the paper." %}
+
+So, unlike in the flat case, the requirements for hierarchical clustering can all be satisfied, and they are strong enough to agree with our intuition of clusters: every admissible method keeps the clusters that are clearly there. At the same time, they leave infinitely many "best" methods. There is therefore room to impose further requirements, for instance ones that depend on the domain or the task, to choose among them.
 
 ## Kleinberg's impossibility theorem
 
@@ -158,6 +160,10 @@ $$
 $$
 
 Any finite collection of admissible methods therefore shares a common backbone, obtained with the smallest of their margins. Unlike strongly admissible methods, however, admissible methods have no coarsest member: no cluster other than the root and the single points is found by all of them.
+
+## Room for more requirements
+
+Unlike flat clustering, hierarchical clustering admits methods that satisfy all of Kleinberg's requirements. These requirements are not empty either: by the backbone theorem, they force every strongly admissible method to find the well-separated clusters, as our intuition of clusters demands. Yet they do not single out one method: infinitely many maximal methods remain, and they can disagree. The requirements are therefore satisfiable and meaningful, and they still leave room for more. Further properties, possibly specific to a domain or a task, can be added on top of them to choose among the admissible methods. Exactness on ultrametrics, which we added above, is one example of such a property.
 
 ## References
 
