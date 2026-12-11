@@ -33,7 +33,7 @@ Most clustering methods return a single grouping of the data. Hierarchical clust
 
 {% include research-figure.liquid src="/assets/img/research/hierarchy-example.svg" alt="Points grouped into nested clusters A and B, and the corresponding tree in which A splits into two sub-clusters and B into three." caption="**Figure 1.** A hierarchical clustering. (a) Nested clusters: A and B, each made of smaller clusters. (b) The corresponding tree. The three sub-clusters of B merge at the same level, so the tree need not be binary." %}
 
-There are many hierarchical clustering methods, however, and they build different trees from the same data. Which one should we use, and what would it even mean for a tree to be right? My collaborators and I approach these questions from two directions.
+There are many hierarchical clustering methods, however, and they build different trees from the same data. Which one should we use, and what would it even mean for a tree to be right? My collaborators and I approach these questions in two projects.
 
 ## Is hierarchical clustering well-posed?
 
@@ -46,7 +46,7 @@ Flat clustering is not: Kleinberg proposed three seemingly natural requirements 
 
 ## Which linkage rule should we use?
 
-Our second project takes a different route. Instead of starting from requirements on clustering methods, as in the axiomatic study, we start from the clusters themselves. A cluster is *locally well separated* if each of its points is closer to every other point of the cluster than to any point outside it. This starting point is more constrained, since not every meaningful cluster passes the test. But the clusters that do pass are clearly supported by the data, so a good method should find all of them.
+Our second project takes a different approach. Instead of starting from requirements on clustering methods, as in the first project, we start from the clusters themselves. A cluster is *locally well separated* if each of its points is closer to every other point of the cluster than to any point outside it. This starting point is more constrained, since not every meaningful cluster passes the test. But the clusters that do pass are clearly supported by the data, so a good method should find all of them.
 
 We use this test to compare the variants of linkage, the most popular hierarchical clustering method, which build different trees from the same data. We characterize exactly which variants are guaranteed to find every locally well-separated cluster: single, complete and average linkage are; Ward's, centroid and median linkage are not. So the tree built by any guaranteed variant contains every locally well-separated cluster. To recover them, we simply remove the other clusters from the tree (Figure 3).
 
@@ -57,7 +57,7 @@ We use this test to compare the variants of linkage, the most popular hierarchic
 
 ## A common picture
 
-The two projects start from different points: the axiomatic study from requirements on methods, the linkage study from a requirement on clusters. Surprisingly, they end up asking for almost the same thing. The axioms force every admissible method to keep the clusters that are clearly *well separated*, in which every dissimilarity inside the cluster is smaller than every dissimilarity from the cluster to the rest of the data. The linkage study asks for all the *locally* well-separated clusters, where the same comparison is made point by point, a slightly weaker condition. In fact, the hierarchy of all locally well-separated clusters is itself one of the methods that satisfy all the axioms. So, from both sides, there is no single right tree, but there is a part of the tree that every good method should get right: the clusters that stand clearly apart from the rest of the data. Beyond them, methods may differ, and the choice can be left to the task at hand.
+The two projects start from different points: the first from requirements on methods, the second from a requirement on clusters. Surprisingly, they end up asking for almost the same thing. The axioms force every admissible method to keep the clusters that are clearly *well separated*, in which every dissimilarity inside the cluster is smaller than every dissimilarity from the cluster to the rest of the data. The second project asks for all the *locally* well-separated clusters, where the same comparison is made point by point, a slightly weaker condition. In fact, the hierarchy of all locally well-separated clusters is itself one of the methods that satisfy all the axioms. So, in both projects, there is no single right tree, but there is a part of the tree that every good method should get right: the clusters that stand clearly apart from the rest of the data. Beyond them, methods may differ, and the choice can be left to the task at hand.
 
 ## References
 
