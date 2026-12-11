@@ -4,7 +4,7 @@ title: Axioms for hierarchical clustering
 permalink: /research/hierarchical-clustering/
 parent: /research/
 lede: >-
-  Clustering has no agreed-upon definition, and no clustering method can satisfy three natural requirements at once.
+  Clustering has no agreed-upon definition, and no clustering method can satisfy three seemingly natural requirements at once.
   Hierarchical clustering escapes this impossibility.
 description: >-
   Daichi Kuroda's research on the foundations of hierarchical clustering: why clustering is ill-posed,
@@ -34,7 +34,7 @@ HOW TO EDIT THIS PAGE (this comment is not shown on the site)
 
 ## Clustering is ill-posed
 
-Clustering is one of the most widely used tasks in machine learning and data analysis. The task is to group similar points into the same group, a *cluster*, while putting dissimilar points into different clusters. However, clustering is an ill-posed problem. There is no consensus on what a cluster is, and the same data often admit several equally sensible clusterings (Figure 1). This is more than a practical nuisance: Kleinberg (2002) proved that no clustering method can satisfy three natural requirements at the same time ([details below](#kleinbergs-impossibility-theorem)).
+Clustering is one of the most widely used tasks in machine learning and data analysis. The task is to group similar points into the same group, a *cluster*, while putting dissimilar points into different clusters. However, clustering is an ill-posed problem. There is no consensus on what a cluster is, and the same data often admit several equally sensible clusterings (Figure 1). This is more than a practical nuisance: Kleinberg (2002) proposed three seemingly natural requirements for a clustering method, and proved that no method can satisfy all three at the same time ([details below](#kleinbergs-impossibility-theorem)).
 
 {% include research-figure.liquid src="/assets/img/research/flat-clusterings.svg" alt="The same 25 points shown three times: unlabeled, split into two clusters, and split into five clusters." caption="**Figure 1.** Which clustering is correct? The data in (a) can be split into two clusters (b) or into five (c). Both answers are sensible: they describe the data at different resolutions." %}
 
@@ -70,7 +70,7 @@ The key notion is a transformation that makes a given clustering more pronounced
 
 {% include research-figure.liquid src="/assets/img/research/kleinberg-axioms.svg" alt="Four panels, each showing data before and after a change. Strengthening: distances inside each cluster shrink and distances between clusters grow. Scale invariance: enlarging all distances keeps the same clusters. Richness: for any grouping of the points, some data make this grouping the output. Consistency: after pulling the points of each cluster together and pushing clusters apart, the output stays the same." caption="**Figure 4.** Strengthening and Kleinberg's three axioms, each shown as data before and after a change, with the clusters found by the method outlined. Strengthening the partition {A, B}: every distance inside a cluster shrinks (solid) and every distance between the clusters grows (dashed). Scale invariance: enlarging all distances does not change the clusters. Richness: for any grouping of the points, there are data on which this grouping is the output. Consistency: if the points of each output cluster are pulled together and different clusters pushed apart, the output does not change." %}
 
-Each requirement is natural on its own. Here is the intuition behind each one.
+Each requirement seems natural on its own. Here is the intuition behind each one.
 
 *Scale invariance*: dissimilarities usually come with a unit, such as meters or seconds, and changing the unit multiplies all of them by the same number. The data themselves have not changed, so the clusters should not change either. A method that merges clusters only while they are less than 1 apart fails this requirement: it gives different answers in meters and in kilometers.
 
