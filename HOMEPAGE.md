@@ -15,7 +15,8 @@ The al-folio template files remain in the repository but are excluded from the b
 | Courses taught                            | `_data/teaching.yml`                                                            |
 | Supervised students                       | `_data/supervision.yml`                                                         |
 | Publications (newest first)               | `_data/research.json` (+ `_bibliography/papers.bib`)                            |
-| Hierarchical clustering page              | `_pages/research/hierarchical-clustering.md`                                    |
+| CV (PDF linked under your name)           | `assets/files/cv.pdf`, compiled from `~/interns/interns/cv_homepage.tex`        |
+| Research pages                            | `_pages/research/` (`overview.md`, `hierarchical-clustering.md`, `linkage.md`)  |
 | Styles / scripts                          | `assets/css/research.css`, `assets/js/research.js`                              |
 | Templates                                 | `_layouts/research.liquid` (shell), `home.liquid`, `topic.liquid`; `_includes/` |
 
